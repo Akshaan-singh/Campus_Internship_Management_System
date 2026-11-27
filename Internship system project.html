@@ -1,0 +1,269 @@
+<html>
+    <head>
+        <title>Campus Internship Management System</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+   
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Campus<span>Intern</span></h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#companies">Companies</a></li>
+                <li><a href="#apply">Apply</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+<header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Campus Internship Management System</h1>
+            <p>An easy-to-use college web portal connecting students with top industry internship opportunities and fast faculty approvals.</p>
+            <a href="#apply" class="btn btn-primary">Apply for Internship</a>
+        </div>
+    </header>
+
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About The Project</h2>
+            <p class="section-desc">
+                The Campus Internship Management System replaces manual paperwork with a simple online solution. 
+                It helps first-year and senior B.Tech students discover verified internships, submit digital applications, 
+                and receive departmental approval without visiting office counters repeatedly.
+            </p>
+        </div>
+    </section>
+
+
+     <section id="features" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Core Features</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Student Registration</h3>
+                    <p>Register with your name, roll number, and department to build an active internship profile.</p>
+                </div>
+                <div class="card">
+                    <h3>Company Listings</h3>
+                    <p>Browse verified hiring partners with clear details on stipends, roles, and locations.</p>
+                </div>
+                <div class="card">
+                    <h3>Faculty Approval</h3>
+                    <p>Department professors can review student requests and provide digital NOC clearance.</p>
+                </div>
+                <div class="card">
+                    <h3>Progress Tracking</h3>
+                    <p>Easily check whether your application is submitted, pending review, or officially approved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="companies" class="section">
+    <div class="container">
+        <h2 class="section-title">Our Hiring Partners</h2>
+        <p class="section-desc">
+            Explore available internship opportunities and apply to the company that interests you.
+        </p>
+
+        <div class="grid-cards">
+
+            <div class="company-card">
+                <h3>TCS</h3>
+                <p>Web Developer Intern</p>
+                <p>₹15,000/month</p>
+                <p>Pune (Hybrid)</p>
+                <button class="btn btn-small"
+                    onclick="selectCompany('TCS', 'Web Development')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="company-card">
+                <h3>Infosys</h3>
+                <p>Python & AI Intern</p>
+                <p>₹14,000/month</p>
+                <p>Bengaluru (Remote)</p>
+                <button class="btn btn-small"
+                    onclick="selectCompany('Infosys', 'Python & AI')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="company-card">
+                <h3>Wipro</h3>
+                <p>Cloud Support Intern</p>
+                <p>₹13,500/month</p>
+                <p>Hyderabad</p>
+                <button class="btn btn-small"
+                    onclick="selectCompany('Wipro', 'Cloud Computing')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="company-card">
+                <h3>Tech Mahindra</h3>
+                <p>Java Developer Intern</p>
+                <p>₹15,000/month</p>
+                <p>Noida (Hybrid)</p>
+                <button class="btn btn-small"
+                    onclick="selectCompany('Tech Mahindra', 'Java Development')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="company-card">
+                <h3>Cognizant</h3>
+                <p>Data Analyst Intern</p>
+                <p>₹16,000/month</p>
+                <p>Chennai</p>
+                <button class="btn btn-small"
+                    onclick="selectCompany('Cognizant', 'Data Analytics')">
+                    Apply Now
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="apply" class="section bg-light">
+    <div class="container">
+        <h2 class="section-title">Apply for Internship</h2>
+
+        <div class="form-container">
+            <form id="applicationForm">
+
+                <div class="form-group">
+                    <label for="studentName">Name</label>
+                    <input type="text" id="studentName" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentEmail">Email</label>
+                    <input type="email" id="studentEmail" placeholder="yourname@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentDepartment">Branch</label>
+                    <select id="studentDepartment" required>
+                        <option value="">Select Branch</option>
+                        <option value="CSE">CSE</option>
+                        <option value="IT">IT</option>
+                        <option value="ECE">ECE</option>
+                        <option value="Mechanical">Mechanical</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="internshipDomain">Domain</label>
+                    <select id="internshipDomain" required>
+                        <option value="">Select Domain</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Python AI">Python & AI</option>
+                        <option value="Cloud">Cloud Computing</option>
+                        <option value="Data Analytics">Data Analytics</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferredCompany">Company</label>
+                    <select id="preferredCompany" required>
+                        <option value="">Select Company</option>
+                        <option value="TCS">TCS</option>
+                        <option value="Infosys">Infosys</option>
+                        <option value="Google">Google</option>
+                        <option value="Tech Mahindra">Tech Mahindra</option>
+                        <option value="Cognizant">Cognizant</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    Apply
+                </button>
+
+            </form>
+
+            <div id="statusMessage" class="status-box"></div>
+        </div>
+    </div>
+</section>
+
+<div class="table-container">
+    <h3>Applications</h3>
+
+    <table class="simple-table" id="submissionsTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Branch</th>
+                <th>Company</th>
+                <th>Domain</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                  <tr>
+                <td>Akshaan singh choudhary</td>
+                <td>CSE</td>
+                <td>GOOGLE</td>
+                <td>QUANTUM COMPUTING</td>
+                <td><span class="badge badge-success">under review</span></td>
+            </tr>
+
+                <td>Rahul Sharma</td>
+                <td>CSE</td>
+                <td>TCS</td>
+                <td>Web Dev</td>
+                <td><span class="badge badge-success">Selected</span></td>
+            </tr>
+
+            <tr>
+                <td>Priya Singh</td>
+                <td>IT</td>
+                <td>Infosys</td>
+                <td>Python & AI</td>
+                <td><span class="badge badge-warning">Pending</span></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<footer id="contact" class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <h3>Internship Portal</h3>
+            <p>Mini Project made using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div>
+            <h3>College</h3>
+            <p>Lovely Professional University</p>
+            <p>B.Tech CSE</p>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>AKSHAAN@GMAIL.COM</p>
+            <p>+91 96821 90789</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>2026 Internship Portal | CSE Mini Project</p>
+    </div>
+
+</footer>
+</body>
+
+
+</html>
